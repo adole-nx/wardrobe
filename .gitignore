@@ -1,0 +1,43 @@
+# ---- secrets (NEVER commit) ----
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*serviceAccount*.json
+*service-account*.json
+google-services.json
+GoogleService-Info.plist
+
+# ---- Expo / React Native ----
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# ---- Metro / build ----
+.metro-health-check*
+.gradle/
+android/
+ios/
+
+# ---- Vercel ----
+.vercel/
+
+# ---- Claude Code tooling (personal, not for contributors) ----
+.claude/
+
+# ---- misc ----
+npm-debug.*
+yarn-error.*
+.DS_Store
+*.log
+__tmp_scaffold/
